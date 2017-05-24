@@ -1,0 +1,48 @@
+# Programs
+
+```
+We will be running ExaML, ExaBayes, RAxML, and Astral, among other programs.  Each are optimized for MPI and/or run using GNU parallel (ASTRAL, ASTRID):
+
+ExaML (https://sco.h-its.org/exelixis/web/software/examl/)
+ExaBayes (https://sco.h-its.org/exelixis/web/software/exabayes/)
+RAxML (https://sco.h-its.org/exelixis/web/software/raxml/index.html)
+ASTRAL (https://github.com/smirarab/ASTRAL)
+ASTRID (https://github.com/pranjalv123/ASTRID)
+BioGeoBears (http://phylo.wikidot.com/biogeobears)
+RevBayes (https://github.com/revbayes/revbayes)
+MCMCtree (http://abacus.gene.ucl.ac.uk/software/paml.html)
+PhyloBayes (http://megasun.bch.umontreal.ca/People/lartillot/www/downloadmpi.html)
+```
+
+# Publications
+
+```
+In prep
+-------
+
+JA Esselstyn, CH Oliveros, MT Swanson, BC Faircloth. In prep. Interrogating difficult nodes in the placental mammal tree with thousands of loci and expanded taxon sampling.
+
+
+In revision
+-----------
+
+ME Alfaro, BC Faircloth, RC Harrington, L Sorenson, M Friedman, CE Thacker, and TJ Near. Explosive diversification of marine fishes at the Cretaceous-Paleogene boundary. Nature Ecol Evol.
+
+
+Published/Accepted
+------------------
+
+BC Faircloth. Identifying conserved genomic elements and designing universal probe sets to enrich them. Methods Ecol Evol. doi: 10.1111/2041-210X.12754.
+
+P Chakrabarty‡ † , BC Faircloth‡ † , CD McMahan, WB Ludt, WL Fink, TJ Near, A Dornberg, JS Albert, J Arroyave, MLJ Stiassny, L Sorenson, ME Alfaro†. Comparative systematics of Ostariophysan fishes with a focus on the perplexing characins (Ostariophysi: Characi- formes) using ultraconserved elements, traditional genes, and morphology. Syst Biol. doi:10.1093/sysbio/syx038.
+
+RC Harrington, BC Faircloth, RI Eytan, WL Smith, TJ Near, ME Alfaro, M Friedman. 2016. Phylogenomic analysis of carangimorph fishes reveals flatfish asymmetry arose in a blink of the evolutionary eye. BMC Evol Biol 7:12709. pmid: 27769164 doi: 10.1186/s12862-016-0786-x
+
+RG Moyle, CH Oliveros, MJ Andersen, PA Hosner, BW Benz, JD Manthey, SL Travers, RM Brown, BC Faircloth. 2016. Tectonic collision and uplift of Wallacea triggered the global songbird radiation. Nat Commun 7:12709. pmid: 27575437 doi: 10.1038/ncomms12709
+
+MG Harvey, BT Smith, TC Glenn, BC Faircloth, RT Brumfield. 2016. Sequence capture versus restriction site associated DNA sequencing for shallow systematics. Syst Biol 65:910-924. pmid: 27288477 doi: 10.1093/sysbio/syw036.
+
+RW Bryson Jr., BC Faircloth, WLE Tsai, JE McCormack, J Klicka. 2016. Target enrichment of thousands of ultraconserved elements sheds new light on early relationships within New World sparrows (Aves: Passerellidae). Auk 133:451-458. doi: 10.1642/AUK-16-26.1.
+
+MD McGee, BC Faircloth, SR Borstein, J Zheng, CD Hulsey, PC Wainwright, ME Alfaro. 2016. Replicated divergence in cichlid radiations mirrors a major vertebrate innovation. Proc Roy Soc B 283: 20151413. pmid: 26763694 doi: 10.1098/rspb.2015.1413.
+```
