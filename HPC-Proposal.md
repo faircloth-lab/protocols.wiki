@@ -14,6 +14,20 @@ MCMCtree (http://abacus.gene.ucl.ac.uk/software/paml.html)
 PhyloBayes (http://megasun.bch.umontreal.ca/People/lartillot/www/downloadmpi.html)
 ```
 
+# Scaling and Performance Information
+
+```
+CPU Range: 1-480.  The upper end of the range will be used for the ExaML, ExaBayes, and RAxML programs.
+
+Scaling characteristics of ExaML, ExaBayes, RAxML, ASTRAL, and ASTRID are available from:
+
+ExaML: https://doi.org/10.1093/bioinformatics/btv184
+ExaBayes: https://doi.org/10.1093/molbev/msu236
+RAxML: https://doi.org/10.1093/bioinformatics/btu033
+ASTRAL: https://doi.org/10.1093/bioinformatics/btv234
+ASTRID: https://doi.org/10.1186/1471-2164-16-S10-S3
+```
+
 # Publications
 
 ```
