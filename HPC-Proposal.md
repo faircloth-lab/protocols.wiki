@@ -48,7 +48,7 @@ Published/Accepted
 
 BC Faircloth. Identifying conserved genomic elements and designing universal probe sets to enrich them. Methods Ecol Evol. doi: 10.1111/2041-210X.12754.
 
-P Chakrabarty‡ † , BC Faircloth‡ † , CD McMahan, WB Ludt, WL Fink, TJ Near, A Dornberg, JS Albert, J Arroyave, MLJ Stiassny, L Sorenson, ME Alfaro†. Comparative systematics of Ostariophysan fishes with a focus on the perplexing characins (Ostariophysi: Characi- formes) using ultraconserved elements, traditional genes, and morphology. Syst Biol. doi:10.1093/sysbio/syx038.
+P Chakrabarty, BC Faircloth, CD McMahan, WB Ludt, WL Fink, TJ Near, A Dornberg, JS Albert, J Arroyave, MLJ Stiassny, L Sorenson, ME Alfaro†. Comparative systematics of Ostariophysan fishes with a focus on the perplexing characins (Ostariophysi: Characi- formes) using ultraconserved elements, traditional genes, and morphology. Syst Biol. doi:10.1093/sysbio/syx038.
 
 RC Harrington, BC Faircloth, RI Eytan, WL Smith, TJ Near, ME Alfaro, M Friedman. 2016. Phylogenomic analysis of carangimorph fishes reveals flatfish asymmetry arose in a blink of the evolutionary eye. BMC Evol Biol 7:12709. pmid: 27769164 doi: 10.1186/s12862-016-0786-x
 
