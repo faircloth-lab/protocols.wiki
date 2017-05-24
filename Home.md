@@ -4,6 +4,6 @@
 
 # HPC Information
 
-[[HPC Grant Information|HpcProposal]]
+[[HPC Grant Information|HPC-Proposal]]
 
 
