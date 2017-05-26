@@ -60,3 +60,11 @@ RW Bryson Jr., BC Faircloth, WLE Tsai, JE McCormack, J Klicka. 2016. Target enri
 
 MD McGee, BC Faircloth, SR Borstein, J Zheng, CD Hulsey, PC Wainwright, ME Alfaro. 2016. Replicated divergence in cichlid radiations mirrors a major vertebrate innovation. Proc Roy Soc B 283: 20151413. pmid: 26763694 doi: 10.1098/rspb.2015.1413.
 ```
+
+# Grants awarded and/or pending
+
+```
+DEB-1655624. Collaborative Research: All Birds: A Time-scaled Avian Tree From Integrated Phylogenomic and Fossil Data.
+
+LSU OSP Proposal #44798 - 1
+```
