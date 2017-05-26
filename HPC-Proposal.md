@@ -14,6 +14,12 @@ MCMCtree (http://abacus.gene.ucl.ac.uk/software/paml.html)
 PhyloBayes (http://megasun.bch.umontreal.ca/People/lartillot/www/downloadmpi.html)
 ```
 
+# Code requirements
+
+```
+openmpi-1.6.2-gcc-4.7.2
+```
+
 # Scaling and Performance Information
 
 ```
