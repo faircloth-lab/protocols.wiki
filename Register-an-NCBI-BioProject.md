@@ -66,8 +66,8 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
     Please use the BioProject ID PRJNA304409 with your correspondence and your data
     submissions.
 
-    Send questions to bioprojecthelp@ncbi.nlm.nih.gov, and include the BioProject ID
-    and organism name.
+    Send questions to bioprojecthelp@ncbi.nlm.nih.gov, and include the BioProject 
+    ID and organism name.
 
     Regards,
 
