@@ -17,23 +17,23 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
 2. Log in to the [NCBI submissions portal](https://submit.ncbi.nlm.nih.gov/), and click on the BioProject link:
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-submissions-portal.png|alt=ncbi-submissions-portal]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject.png|alt=ncbi-bioproject.png]]
 
 3. Click on the `New submission` link. The `Submitter` info should automatically be filled in using info from your profile.  Verify the info and click `Continue`.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-submitter.png|alt=ncbi-submitter]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-submitter.png|alt=ncbi-submitter]]
 
 4. On the **Project type** tab, select `Raw sequence reads` under **Project data type** and `Multispecies` under **Sample scope**.  Click `Continue`.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-project-type.png|alt=ncbi-project-type]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-type.png|alt=ncbi-project-type]]
 
 5. On the **Target** tab, fill in descriptions for `Organism name` and `Multispecies description`.  Click `Continue`.  `Organism name` can be a general description of the class of organisms (e.g. "Oscine passerines").
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-target-tab.png|alt=ncbi-target-tab]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-target-tab.png|alt=ncbi-target-tab]]
 
 6. On the **General Info** tab, provide a `Release Date`, a `Project Title` (which could be your manuscript title), and `Public Description` (which could be your manuscript abstract).  Select `Evolution` under **Relevance**.  Under this tab, you can also add grant numbers and titles for grants that contributed to the project. If you are supported by NSF or NIH, please add your grant numbers and titles here. Click `Continue`.
 
-     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-general-info.png|alt=ncbi-general-info]]
+     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-general-info.png|alt=ncbi-general-info]]
 
 7. On the **BioSample** tab, do not enter any information (we will deal with this for multiple samples as part of [[Register NCBI BioSamples for a BioProject]]) and click `Continue`.
 
@@ -41,11 +41,11 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
 8. On the **Publications** tab, provide the DOI of your manuscript, if available.  Click `Continue`.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-publications.png|alt=ncbi-publications]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-publications.png|alt=ncbi-publications]]
 
 9. Review the information on the **Overview** tab and click `Submit` at the bottom, if no changes are needed.  Wait for the BioProject submission to be processed (may take only a few minutes to receive the email from NCBI).  A processed BioProject will look like this:
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-processed.png|alt=ncbi-processed]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-processed.png|alt=ncbi-processed]]
 
 10. And, you'll receive an email from NCBI with something similar to the following contents:
 
