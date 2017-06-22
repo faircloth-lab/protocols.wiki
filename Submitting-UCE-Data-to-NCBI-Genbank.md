@@ -69,7 +69,7 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
     -H y -a s -V v -r sequin
     ```
 
-    Check the validations files(*.val) in the sequin folder and correct any **errors**.  You can ignore **warnings**.
+    Check the validations files (`*.val`) in the sequin folder and correct any **errors**.  You can ignore **warnings**.
 
 8.  Submit all `*.sqn` files using [SequinMacroSend](http://www.ncbi.nlm.nih.gov/LargeDirSubs/dir_submit.cgi) by filling in your information along with the following addition as a "note":
 
