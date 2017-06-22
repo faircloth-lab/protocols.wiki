@@ -27,7 +27,7 @@
 
     Use only valid institution codes (which can be found here) in the voucher information. You can also include an `[exclude taxa]` or an `[exclude loci]` section in the `ncbi.conf` file if you wish to exclude some samples or loci.
 
-3. Run the phyluce_ncbi_prep_uce_align_files_for_ncbi_targeted_locus_db code against the config file and the folder of alignments that you are annotating.
+3. Run the `phyluce_ncbi_prep_uce_align_files_for_ncbi_targeted_locus_db` program against the config file and the folder of alignments that you are annotating.
 
     ```
     phyluce_ncbi_prep_uce_align_files_for_ncbi_targeted_locus_db \
@@ -67,7 +67,7 @@
 
     Check the validations files(*.val) in the sequin folder and correct any **errors**.  You can ignore **warnings**.
 
-8.  Submit all `*.sqn` files using (SequinMacroSend)[http://www.ncbi.nlm.nih.gov/LargeDirSubs/dir_submit.cgi] by filling in your information along with the following addition as a "note":
+8.  Submit all `*.sqn` files using [SequinMacroSend](http://www.ncbi.nlm.nih.gov/LargeDirSubs/dir_submit.cgi) by filling in your information along with the following addition as a "note":
 
     ```
     This submission is meant for the Targeted Locus Study database and the contigs
@@ -81,9 +81,9 @@
 
     If you have more than 19 files, it appears you need to upload these in batches.  Once submitted, GenBank staff will provide your accession numbers and/or to feedback on your submission.
 
-9. Provided NCBI staff do not notify you of any problems, YOU ARE DONE!! You can safely ignore the steps below - you should not have to deal with Sequin.
+9. Provided NCBI staff do not notify you of any problems, **YOU ARE DONE**!! You can safely ignore the steps below - you should not have to deal with Sequin.
 
-## Optional Steps
+## Optional Steps (only perform these if requested by NCBI staff)
 
 In the case that you are asked to perform vector screening by NCBI staff, you will need to perform the following steps:
 
