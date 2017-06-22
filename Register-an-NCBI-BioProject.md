@@ -80,3 +80,8 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
     info@ncbi.nlm.nih.gov (for general questions regarding NCBI)
     ***********************************************************
     ```
+11. If you are registering BioSamples at this time, proceed to [[Register NCBI BioSamples for a BioProject]].  Otherwise, you can use this BioProject number (PRJNAXXXXXXXX) in your manuscript as the "pointer" to all data associated with your project.  A finished BioProject page that points to all available data looks something like this (for https://www.ncbi.nlm.nih.gov/bioproject/304409):
+
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-example.png|alt=ncbi-bioproject-example]]
+
+
