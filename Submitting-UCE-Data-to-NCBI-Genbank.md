@@ -1,3 +1,12 @@
+```
+Title:       Submitting UCE Data to NCBI Genbank     
+Project:     faircloth-lab documentation project  
+Author:      Carl Oliveros, Brant Faircloth  
+Affiliation: faircloth-lab  
+Web:         http://faircloth-lab.org  
+Date:        22 June 2017
+```
+
 # Purpose
 
 These are the steps to follow to submit data from enriched UCE contigs (and other sorts of enriched, contig-like data) to the NCBI Targeted Locus Study database, which is part of NCBI Genbank.
