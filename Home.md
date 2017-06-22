@@ -2,6 +2,8 @@
 
 ## general
 
+[[lab-solutions]]
+
 ## library preparation
 
 ## uce enrichment
