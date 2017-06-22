@@ -12,7 +12,7 @@
 
 # Data Protocols
 
-* [[Submitting UCE Data to NCBI|NCBI-UCE]]
+* [[Submitting UCE Data to NCBI Genbank|NCBI-UCE]]
 * [[Submitting Read Data to NCBI SRA|NCBI-SRA]]
 
 
