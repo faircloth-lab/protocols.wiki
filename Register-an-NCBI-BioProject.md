@@ -41,7 +41,7 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-publications.png|alt=ncbi-publications]]
 
-9. Review the information on the **Overview** tab and click `Submit` at the bottom if no changes are needed.  Wait for the BioProject submission to be processed (may take only a few minutes to receive the email from NCBI).  A processed BioProject will look like this:
+9. Review the information on the **Overview** tab and click `Submit` at the bottom, if no changes are needed.  Wait for the BioProject submission to be processed (may take only a few minutes to receive the email from NCBI).  A processed BioProject will look like this:
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-processed.png|alt=ncbi-processed]]
 
