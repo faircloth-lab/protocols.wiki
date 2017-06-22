@@ -6,4 +6,15 @@
 
 [[HPC Grant Information|HPC-Proposal]]
 
+# Lab Protocols
+
+# Computational Protocols
+
+# Data Protocols
+
+[[Submitting UCE Data to NCBI|NCBI-UCE]]
+[[Submitting Read Data to NCBI SRA|NCBI-SRA]]
+
+
+
 
