@@ -55,3 +55,43 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
     The **Comments** tab will tell you any errors or warnings associated with your BioSample worksheet.  Be sure to correct all errors before continuing.  Warnings may be ok.  Click `Continue`.  Review the submission on the Overview tab and click `Submit` at the bottom if no other changes are necessary.  Wait for the BioSample to be processed.
 
    Sometimes, taxonomy differences between your "organism" (from table above) can conflict with the entries in [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy), and sometimes the changes needed can get hung up at NCBI.  If you've been waiting for more than 3-4 business days for your BioSamples to process, you should email NCBI at the contact for BioSamples (biosamplehelp@ncbi.nlm.nih.gov).
+
+8. You should eventually receive an email from NCBI that looks similar to this:
+ 
+    ```
+    Dear Brant Faircloth,
+
+    This is an automatic acknowledgment that your recent submission to the BioSample
+    database has been successfully processed and will be released on the date
+    specified.
+
+    BioSample accessions:  SAMN05915021, SAMN05915022, ... see attached file.
+    Temporary SubmissionID:  SUB2020739
+    Release date:  when referenced data is published
+
+    Your BioSample records will be accessible with the following links:
+    See object links in the attachment to this message.
+
+    Please reference BioSample accessions SAMN05915021, SAMN05915022, SAMN05915023,
+    SAMN05915024, SAMN05915025, SAMN05915026, SAMN05915027, SAMN05915028,
+    SAMN05915029, SAMN05915030, ... see attached file. when making corresponding
+    sequence data submissions.
+
+    Send questions and update requests to biosamplehelp@ncbi.nlm.nih.gov; include
+    the BioSample accessions SAMN05915021, SAMN05915022, SAMN05915023, 
+    SAMN05915024, SAMN05915025, SAMN05915026, SAMN05915027, SAMN05915028,
+    SAMN05915029, SAMN05915030, ... see attached file. in any correspondence.
+
+    Regards,
+
+    NCBI BioSample Submissions Staff
+    Bethesda, Maryland USA
+    ***********************************************************
+    (301) 496-2475
+    (301) 480-2918 (Fax)
+    biosamplehelp@ncbi.nlm.nih.gov (for BioSample questions/replies)
+    info@ncbi.nlm.nih.gov (for general questions regarding NCBI)
+    ***********************************************************
+    ```
+
+9. If you are uploading data to NCBI SRA proceed to [[Submitting Read Data to NCBI SRA]].
