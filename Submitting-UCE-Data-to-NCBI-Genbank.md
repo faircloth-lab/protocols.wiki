@@ -13,9 +13,13 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
 ## Steps
 
-1. Find the alignment files for the incomplete matrix containing data from ALL of the loci you enriched (this should be the untrimmed contigs).
+1. [[Register an NCBI BioProject]]
 
-2. Prepare an `ncbi.conf` file that contains metadata for all contigs for each sample that looks similar to:
+2. [[Register NCBI BioSamples for a BioProject]]
+
+2. Find the alignment files for the incomplete matrix containing data from ALL of the loci you enriched (this should be the untrimmed contigs).
+
+3. Prepare an `ncbi.conf` file that contains metadata for all contigs for each sample that looks similar to:
 
     ```
     [metadata]
