@@ -25,7 +25,7 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-project-type.png|alt=ncbi-project-type]]
 
-5. On the **Target** tab, fill in descriptions for `Organism name` and `Multispecies description`.  Click `Continue`.
+5. On the **Target** tab, fill in descriptions for `Organism name` and `Multispecies description`.  Click `Continue`.  `Organism name` can be a general description of the class of organisms (e.g. "Oscine passerines").
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-target-tab.png|alt=ncbi-target-tab]]
 
