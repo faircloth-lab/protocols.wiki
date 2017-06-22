@@ -46,13 +46,14 @@
 5. Create  a text file named comment.txt with contents similar to:
 
     ```
-    We identified thousands of ultra-conserved elements (UCEs) in 106 birds to examine songbird diversification.  All of the UCEs from one bird are included in a single TLS project.
+    We identified thousands of ultra-conserved elements (UCEs) in 106 birds to
+    examine songbird diversification.  All of the UCEs from one bird are
+    included in a single TLS project.
     ```
 
 6. Use the wizard in https://submit.ncbi.nlm.nih.gov/structcomment/nongenomes/ to create a an assembly structured comment and save it as `assembly.cmt`.
 
     [[https://github.com/faircloth-lab/home/blob/master/images/assembly.cmt.png|alt=assembly.cmt]]
-
 
 7. Get [tbl2asn](ftp://ftp.ncbi.nih.gov/toolbox/ncbi_tools/converters/by_program/tbl2asn/).  For a description of all command line arguments of tbl2asn, go to http://www.ncbi.nlm.nih.gov/genbank/tbl2asn2/. Make a separate folder named `sequin` that will hold the `*.sqn` files you are about to generate. Now, run `tbl2asn` on each of the files in the `fsatbl_directory` using the command:
 
@@ -69,18 +70,24 @@
 8.  Submit all `*.sqn` files using (SequinMacroSend)[http://www.ncbi.nlm.nih.gov/LargeDirSubs/dir_submit.cgi] by filling in your information along with the following addition as a "note":
 
     ```
-    This submission is meant for the Targeted Locus Study database and the contigs associated with this submission are from target enriched ultraconserved element loci (sensu Faircloth et al. 2012). Several of these UCE sequences may be <200 bp in length.  In previous emails between Brant Faircloth, Michael Baxter, Rich McVeigh, and DeAnne Olsen Cravaritis, it was decided (not sure who) that for these types of loci (associated with ultra-conserved elements) accepting sequences < 200 bp was allowed.
+    This submission is meant for the Targeted Locus Study database and the contigs
+    associated with this submission are from target enriched ultraconserved element
+    loci (sensu Faircloth et al. 2012). Several of these UCE sequences may be <200
+    bp in length.  In previous emails between Brant Faircloth, Michael Baxter, Rich
+    McVeigh, and DeAnne Olsen Cravaritis, it was decided (not sure who) that for
+    these types of loci (associated with ultra-conserved elements) accepting
+    sequences < 200 bp was allowed.
     ```
 
     If you have more than 19 files, it appears you need to upload these in batches.  Once submitted, GenBank staff will provide your accession numbers and/or to feedback on your submission.
 
-10. Provided NCBI staff do not notify you of any problems, YOU ARE DONE!! You can safely ignore the steps below - you should not have to deal with Sequin.
+9. Provided NCBI staff do not notify you of any problems, YOU ARE DONE!! You can safely ignore the steps below - you should not have to deal with Sequin.
 
 ## Optional Steps
 
 In the case that you are asked to perform vector screening by NCBI staff, you will need to perform the following steps:
 
-11. Open the (Sequin)[http://www.ncbi.nlm.nih.gov/projects/Sequin/download/seq_download.html] program and for each of the `*.sqn` file in the sequin folder (**yes, each and every one of them**) perform the following steps:
+10. Open the [Sequin](http://www.ncbi.nlm.nih.gov/projects/Sequin/download/seq_download.html) program and for each of the `*.sqn` file in the sequin folder (**yes, each and every one of them**) perform the following steps:
 
     1. Open the file using the "Read Existing Record" button:
 
