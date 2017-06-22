@@ -13,9 +13,9 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
 ## Steps
 
-1. [[Register an NCBI BioProject]]
+1. [[Register an NCBI BioProject]] (if you have not already done so)
 
-2. [[Register NCBI BioSamples for a BioProject]]
+2. [[Register NCBI BioSamples for a BioProject]] (if you have not already done so)
 
 3. Find the alignment files for the incomplete matrix containing data from ALL of the loci you enriched (this should be the untrimmed contigs).
 
