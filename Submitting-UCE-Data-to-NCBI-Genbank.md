@@ -56,7 +56,7 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-template-sbt.png|alt=template.sbt]]
 
-5. Create  a text file named comment.txt with contents similar to:
+5. Create  a text file named `comment.txt` with contents similar to:
 
     ```
     We identified thousands of ultra-conserved elements (UCEs) in 106 birds to
