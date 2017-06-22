@@ -8,7 +8,7 @@ Date:        22 June 2017
 ```
 # Purpose
 
-These are the steps to follow to submit raw-read (fastq) data from sequencing runs to the NCBI Sequence Read Archive (SRA).  There are several components parts to this document. These consist of:
+These are the steps to follow to submit raw-read (fastq) data from sequencing runs to the [NCBI Sequence Read Archive (SRA)](https://www.ncbi.nlm.nih.gov/sra).  There are several components parts to this document. These consist of:
 
 1. Registering a BioProject
 2. Registering BioSamples
