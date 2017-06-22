@@ -2,7 +2,7 @@
 
 ## general
 
-[[lab-solutions]]
+[[Lab solutions]]
 
 ## library preparation
 
