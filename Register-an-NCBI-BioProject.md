@@ -23,7 +23,7 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
 4. On the **Project type** tab, select `Raw sequence reads` under **Project data type** and `Multispecies` under **Sample scope**.  Click `Continue`.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-submissions-portal.png|alt=ncbi-submissions-portal]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-project-type.png|alt=ncbi-project-type]]
 
 5. On the **Target** tab, fill in descriptions for `Organism name` and `Multispecies description`.  Click `Continue`.
 
