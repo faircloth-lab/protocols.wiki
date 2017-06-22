@@ -12,8 +12,10 @@
 
 # Data Protocols
 
-* [[Submitting UCE Data to NCBI Genbank]]
+* [[Register an NCBI BioProject]]
+* [[Register NCBI BioSamples for a BioProject]]
 * [[Submitting Read Data to NCBI SRA]]
+* [[Submitting UCE Data to NCBI Genbank]]
 
 
 
