@@ -33,7 +33,7 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
      [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-general-info.png|alt=ncbi-general-info]]
 
-7. On the **BioSample** tab, do not enter any information (we will deal with this for multiple samples as part of [[Register NCBI BioSamples for a BioProject|Registering a BioProject]]) and click `Continue`.
+7. On the **BioSample** tab, do not enter any information (we will deal with this for multiple samples as part of [[Register NCBI BioSamples for a BioProject]]) and click `Continue`.
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-biosample.png|alt=ncbi-biosample]]
 
