@@ -1,3 +1,7 @@
+# Purpose
+
+These are the steps to follow to submit data from enriched UCE contigs (and other sorts of enriched, contig-like data) to the NCBI Targeted Locus Study database, which is part of NCBI Genbank.
+
 ## Steps
 
 1. Find the alignment files for the incomplete matrix containing data from ALL of the loci you enriched (this should be the untrimmed contigs).
