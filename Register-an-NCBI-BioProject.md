@@ -15,7 +15,7 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
 1. Create an NCBI account at the following link, if you do not have one: https://www.ncbi.nlm.nih.gov/account/register/
 
-2. Log in to the NCBI submissions portal, and click on the BioProject link:  https://submit.ncbi.nlm.nih.gov/
+2. Log in to the [NCBI submissions portal](https://submit.ncbi.nlm.nih.gov/), and click on the BioProject link:
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-submissions-portal.png|alt=ncbi-submissions-portal]]
 
