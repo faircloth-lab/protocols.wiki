@@ -17,9 +17,9 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
 2. [[Register NCBI BioSamples for a BioProject]]
 
-2. Find the alignment files for the incomplete matrix containing data from ALL of the loci you enriched (this should be the untrimmed contigs).
+3. Find the alignment files for the incomplete matrix containing data from ALL of the loci you enriched (this should be the untrimmed contigs).
 
-3. Prepare an `ncbi.conf` file that contains metadata for all contigs for each sample that looks similar to:
+4. Prepare an `ncbi.conf` file that contains metadata for all contigs for each sample that looks similar to:
 
     ```
     [metadata]
@@ -44,7 +44,7 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
     Use only valid institution codes (which can be found here) in the voucher information. You can also include an `[exclude taxa]` or an `[exclude loci]` section in the `ncbi.conf` file if you wish to exclude some samples or loci.
 
-3. Run the `phyluce_ncbi_prep_uce_align_files_for_ncbi_targeted_locus_db` program against the config file and the folder of alignments that you are annotating.
+5. Run the `phyluce_ncbi_prep_uce_align_files_for_ncbi_targeted_locus_db` program against the config file and the folder of alignments that you are annotating.
 
     ```
     phyluce_ncbi_prep_uce_align_files_for_ncbi_targeted_locus_db \
@@ -56,11 +56,11 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
     This program will create one `.fsa` file and one `.tbl` file for each of your samples.
 
-4. Create metadata file on http://www.ncbi.nlm.nih.gov/WebSub/template.cgi.  Fill in the form and download it as `template.sbt`.
+6. Create metadata file on http://www.ncbi.nlm.nih.gov/WebSub/template.cgi.  Fill in the form and download it as `template.sbt`.
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-template-sbt.png|alt=template.sbt]]
 
-5. Create  a text file named `comment.txt` with contents similar to:
+7. Create  a text file named `comment.txt` with contents similar to:
 
     ```
     We identified thousands of ultra-conserved elements (UCEs) in 106 birds to
@@ -68,11 +68,11 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
     included in a single TLS project.
     ```
 
-6. Use the wizard in https://submit.ncbi.nlm.nih.gov/structcomment/nongenomes/ to create a an assembly structured comment and save it as `assembly.cmt`.
+8. Use the wizard in https://submit.ncbi.nlm.nih.gov/structcomment/nongenomes/ to create a an assembly structured comment and save it as `assembly.cmt`.
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-template-assembly-cmt.png|alt=assembly.cmt]]
 
-7. Get [tbl2asn](ftp://ftp.ncbi.nih.gov/toolbox/ncbi_tools/converters/by_program/tbl2asn/).  For a description of all command line arguments of tbl2asn, go to http://www.ncbi.nlm.nih.gov/genbank/tbl2asn2/. Make a separate folder named `sequin` that will hold the `*.sqn` files you are about to generate. Now, run `tbl2asn` on each of the files in the `fsatbl_directory` using the command:
+9. Get [tbl2asn](ftp://ftp.ncbi.nih.gov/toolbox/ncbi_tools/converters/by_program/tbl2asn/).  For a description of all command line arguments of tbl2asn, go to http://www.ncbi.nlm.nih.gov/genbank/tbl2asn2/. Make a separate folder named `sequin` that will hold the `*.sqn` files you are about to generate. Now, run `tbl2asn` on each of the files in the `fsatbl_directory` using the command:
 
     ```
     tbl2asn -t template.sbt \
@@ -84,7 +84,7 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
     Check the validations files (`*.val`) in the sequin folder and correct any **errors**.  You can ignore **warnings**.
 
-8.  Submit all `*.sqn` files using [SequinMacroSend](http://www.ncbi.nlm.nih.gov/LargeDirSubs/dir_submit.cgi) by filling in your information along with the following addition as a "note":
+10.  Submit all `*.sqn` files using [SequinMacroSend](http://www.ncbi.nlm.nih.gov/LargeDirSubs/dir_submit.cgi) by filling in your information along with the following addition as a "note":
 
     ```
     This submission is meant for the Targeted Locus Study database and the contigs
@@ -98,13 +98,13 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
     If you have more than 19 files, it appears you need to upload these in batches.  Once submitted, GenBank staff will provide your accession numbers and/or to feedback on your submission.
 
-9. Provided NCBI staff do not notify you of any problems, **YOU ARE DONE**!! You can safely ignore the steps below - you should not have to deal with Sequin.
+11. Provided NCBI staff do not notify you of any problems, **YOU ARE DONE**!! You can safely ignore the steps below - you should not have to deal with Sequin.
 
 ## Optional Steps (only perform these if requested by NCBI staff)
 
 In the case that you are asked to perform vector screening by NCBI staff, you will need to perform the following steps:
 
-10. Open the [Sequin](http://www.ncbi.nlm.nih.gov/projects/Sequin/download/seq_download.html) program and for each of the `*.sqn` file in the sequin folder (**yes, each and every one of them**) perform the following steps:
+12. Open the [Sequin](http://www.ncbi.nlm.nih.gov/projects/Sequin/download/seq_download.html) program and for each of the `*.sqn` file in the sequin folder (**yes, each and every one of them**) perform the following steps:
 
     1. Open the file using the "Read Existing Record" button:
 
