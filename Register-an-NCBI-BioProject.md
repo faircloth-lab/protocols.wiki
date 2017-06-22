@@ -37,7 +37,7 @@ Prior to submitting massively parallel sequencing (MPS) data to NCBI, you want t
 
 7. On the **BioSample** tab, do not enter any information (we will deal with this for multiple samples as part of [[Register NCBI BioSamples for a BioProject]]) and click `Continue`.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-biosample.png|alt=ncbi-biosample]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-bioproject-biosample.png|alt=ncbi-bioproject-biosample]]
 
 8. On the **Publications** tab, provide the DOI of your manuscript, if available.  Click `Continue`.
 
