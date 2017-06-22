@@ -54,7 +54,7 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
 4. Create metadata file on http://www.ncbi.nlm.nih.gov/WebSub/template.cgi.  Fill in the form and download it as `template.sbt`.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/template.sbt.png|alt=template.sbt]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-template-sbt.png|alt=template.sbt]]
 
 5. Create  a text file named comment.txt with contents similar to:
 
@@ -66,7 +66,7 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
 
 6. Use the wizard in https://submit.ncbi.nlm.nih.gov/structcomment/nongenomes/ to create a an assembly structured comment and save it as `assembly.cmt`.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/assembly.cmt.png|alt=assembly.cmt]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-template-assembly-cmt.png|alt=assembly.cmt]]
 
 7. Get [tbl2asn](ftp://ftp.ncbi.nih.gov/toolbox/ncbi_tools/converters/by_program/tbl2asn/).  For a description of all command line arguments of tbl2asn, go to http://www.ncbi.nlm.nih.gov/genbank/tbl2asn2/. Make a separate folder named `sequin` that will hold the `*.sqn` files you are about to generate. Now, run `tbl2asn` on each of the files in the `fsatbl_directory` using the command:
 
@@ -104,15 +104,15 @@ In the case that you are asked to perform vector screening by NCBI staff, you wi
 
     1. Open the file using the "Read Existing Record" button:
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/sequin-open.png|alt=sequin-open]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-sequin-open.png|alt=sequin-open]]
 
     2. Select the "Edit" menu, then select "Edit submitter info."  Enter a release date on the Submission tab then click "Accept":
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/sequin-submitter.png|alt=sequin-submitter]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-sequin-submitter.png|alt=sequin-submitter]]
 
     3. Select the `Search` menu, then select `Vector Screen` and `Vector Search & Trim Tool`.  Click on the `Search Univec` button and wait for the search results:
     
-    [[https://github.com/faircloth-lab/home/blob/master/images/search-univec.png|alt=search-univec]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-sequin-search-univec.png|alt=search-univec]]
 
     4. After the vector search has completed, click on `Select Only Strong and Moderate` then click on `Trim Selected Sequences`.  After trimming has completed, click on `Dismiss` and close the `Trimmed Locations` window.
 
@@ -120,12 +120,8 @@ In the case that you are asked to perform vector screening by NCBI staff, you wi
 
     6. Select the `File` menu, then select `Save As`.  Add `-final` suffix to the file name (e.g. `split_1-final.sqn`).  Click `Yes` when asked to "propagate descriptors", then close the window.
 
-    [[https://github.com/faircloth-lab/home/blob/master/images/sequin-propogate-descriptors.png|alt=sequin-propogate-descriptors]]
+    [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-genbank-tls-sequin-propogate-descriptors.png|alt=sequin-propogate-descriptors]]
 
     7. Repeat the above steps for all `*.sqn` files in the `sequin` folder.
-
-
-    
-
     
 
