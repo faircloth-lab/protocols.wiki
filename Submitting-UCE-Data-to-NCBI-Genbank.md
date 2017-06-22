@@ -37,3 +37,5 @@
     This program will create one `.fsa` file and one `.tbl` file for each of your samples.
 
 4. Create metadata file on http://www.ncbi.nlm.nih.gov/WebSub/template.cgi.  Fill in the form and download it as `template.sbt`.
+
+    [[https://github.com/faircloth-lab/home/blob/master/images/template.sbt.png|alt=template.sbt]]
