@@ -1,9 +1,11 @@
+```
 Title:       Register an NCBI BioProject    
 Project:     faircloth-lab documentation project  
 Author:      Carl Oliveros, Brant Faircloth  
 Affiliation: faircloth-lab  
 Web:         http://faircloth-lab.org  
 Date:        22 June 2017
+```
 
 # Purpose
 
