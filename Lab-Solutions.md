@@ -1,4 +1,4 @@
-* [[10X TBE]]
+* [[10X TBE]] - Usually we just use XXXX.
 * [[Buffer ATL Equivalent]]
 * [[DTT Solution]]
 * [[TE (Tris-EDTA)]]
