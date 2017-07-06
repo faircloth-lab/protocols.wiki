@@ -11,7 +11,7 @@ Date:        6 July 2017
 
 Sometimes, you get your data back from the sequencer, and you find that you have no data for some (many?) samples.  This usually results from the fact that you've made a mistake in getting the correct indexes to the sequencing facility.  Often, they are simply in the wrong orientation and you'll need to reverse complement one of the indexes to fix the problem and have your sequencing center demultiplex your data again.
 
-Other times, the problem is a little more difficult.  This usually happens when a few indexes are mis-specified - so you get zero data for those samples, but lots of data from others.  This also usually results in *really* large `Undetermined_R1_001.fastq.gz` and `Undetermined_R1_001.fastq.gz` files.
+Other times, the problem is a little more difficult.  This usually happens when a few indexes are mis-specified - so you get zero data for those samples, but lots of data from others.  This also usually results in *really* large `Undetermined_R*_001.fastq.gz` files.
 
 Here's how I go about diagnosing the problem and potentially fixing it.
 
