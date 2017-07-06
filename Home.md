@@ -2,7 +2,7 @@
 
 ## general
 
-[[Lab Solutions]]
+* [[Lab Solutions]]
 
 ## library preparation
 
@@ -14,7 +14,7 @@
 
 ## sequencing
 
-[[Fix Demultiplexing]]
+* [[Fix Demultiplexing]]
 
 ## concatenated
 
