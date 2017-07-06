@@ -42,7 +42,7 @@ Here's how I go about diagnosing the problem and potentially fixing it.
 
     These are **line** counts, so be sure to **divide these by 4 to get read counts**.  A pro-tip is that you can turn this into columns using the following find `(.*)\n(.*)\n*` and replace `$1,$2\n` commands work for your favorite text editor.
 
-2. You want to look through this list for samples that either have (1) no reads (they are missing all data) or (2) samples with very little data, like so:
+2. You want to compare this list to what you expect, being aware of samples that are either: (1) completely missing or (2) have very little data, like so:
 
     | Sample|Line Count|Read Count|
     | -----|----------|----------|
