@@ -52,7 +52,7 @@ Here's how I go about diagnosing the problem and potentially fixing it.
     |myrmoborus_myotherinus_LSUMZ_907_R1_001.fastq.gz|   48|     12|
     |myrmoborus_myotherinus_MPEG_60007_R1_001.fastq.gz|  4|      1|
 
-    These samples are likely some with incorrect indexes (we expected them in there but got very few reads out.
+    These samples are likely some with incorrect indexes (we expected them to get lots of reads, but, in reality, they received very few).
 
 5. Take a peak into the undetermined file to get the sequencing machine name in the header line:
 
@@ -113,12 +113,13 @@ Here's how I go about diagnosing the problem and potentially fixing it.
      226926 AAATAAAA+AGATCTCG <== big decrease here
     ```
 
-6. The first ~12 samples have a lot of reads associated with the given index sequences.  You now need to do a little detective work to see how things got screwed up an if these indexes match any/all of your missing samples.  Lots of times one of the indexes in the pair will be in the wrong orientation (so look at the revcomp of the index to help you solve the mystery).
+6. The first ~12 samples have a lot of reads associated with the given index sequences.  **You** now need to do a little detective work to see how things got screwed up and if these indexes match any/all of your missing samples.  Lots of times one of the indexes in the pair will be in the wrong orientation (so look at the revcomp of the index to help you solve the mystery).
 
-7. Once you are pretty sure you have figured things out, download the tarball for BBmap (https://sourceforge.net/projects/bbmap/).  Unzip that somewhere on your machine.  This source has a really handy and fast script to parse out indexes.  For the above, I can parse those index combinations that I want into individual, index-specific `R1` and `R2` files with a command like the following:
+7. Once you are pretty sure you have figured things out, download the tarball for BBmap (https://sourceforge.net/projects/bbmap/).  Unzip that somewhere on your machine.  This source has a really handy and fast script to parse out indexes, named `demuxbyname.sh`.  After solving my missing sample mystery, I can parse those index combinations that I want to use into individual, index-specific `R1` and `R2` files using a command like the following.  The `prefixmode=f` command tells `demuxbyname.sh` to look at the suffix of the header line for the indexes specified by `names=`:
 
     ```
-    ~/src/BBMap_37.33/demuxbyname.sh prefixmode=f \
+    ~/src/BBMap_37.33/demuxbyname.sh \
+        prefixmode=f \
         in=../Undetermined_R1_001.fastq.gz \
         in2=../Undetermined_R2_001.fastq.gz \
         out=%_R1_001.fastq.gz \
@@ -126,7 +127,7 @@ Here's how I go about diagnosing the problem and potentially fixing it.
         names=AAGAGCCA+TTGCGAAG,AAGAGCCA+CATACCAC,AAGAGCCA+CTACAGTG,AAGAGCCA+TAGCGTCT,AAGAGCCA+TGGAGTTG,AAGAGCCA+AGCGTGTT,AAGAGCCA+ACCATCCA,AAGAGCCA+GCTTCGAA,ACAGCTCA+TTGCGAAG,ACAGCTCA+CATACCAC,ACAGCTCA+CTACAGTG,ACAGCTCA+TAGCGTCT
     ```
 
-8. This will create a set of output files corresponding to `R1` and `R2` files for each of the index combinations.  On a pair of ~5 GB `Undetermined_R*_001.fastq.gz` files, this took about 250 seconds.  The output looks like:
+8. This will create a set of output files corresponding to `R1` and `R2` files for each of the index combinations.  On a pair of ~5 GB `Undetermined_R*_001.fastq.gz` files, this took about 250 seconds. That's fast. The output looks like:
 
     ```
     -rw-r--r--. 1 bcf data  68207874 Jul  6 13:28 AAGAGCCA+ACCATCCA_R1_001.fastq.gz
@@ -154,3 +155,5 @@ Here's how I go about diagnosing the problem and potentially fixing it.
     -rw-r--r--. 1 bcf data  72785440 Jul  6 13:28 ACAGCTCA+TTGCGAAG_R1_001.fastq.gz
     -rw-r--r--. 1 bcf data  86357340 Jul  6 13:28 ACAGCTCA+TTGCGAAG_R2_001.fastq.gz
     ```
+
+   Each of the resulting files corresponds to the `R1` and `R2` reads for a given index combination.  There is also no error correction going on here (which is just fine by me).
