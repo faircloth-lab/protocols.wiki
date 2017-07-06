@@ -40,7 +40,7 @@ Here's how I go about diagnosing the problem and potentially fixing it.
     354608
     ```
 
-    These are **line** counts, so be sure to divide these by 4 to get read counts.  A pro-tip is that you can turn this into columns using the following find `(.*)\n(.*)\n*` and replace `$1,$2\n`.
+    These are **line** counts, so be sure to **divide these by 4 to get read counts**.  A pro-tip is that you can turn this into columns using the following find `(.*)\n(.*)\n*` and replace `$1,$2\n`.
 
 2. You want to look through this list for samples that either have (1) no reads (they are missing all data) or (2) samples with very little data, like so:
 
