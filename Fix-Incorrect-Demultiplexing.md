@@ -58,7 +58,6 @@ Here's how I go about diagnosing the problem and potentially fixing it.
 
     ```
     gunzip -c Undetermined_R1_001.fastq.gz| less
-
     ```
 
     That looks like:
