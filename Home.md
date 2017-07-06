@@ -14,7 +14,7 @@
 
 ## sequencing
 
-* [[Fix Demultiplexing]]
+* [[Fix Incorrect Demultiplexing]]
 
 ## concatenated
 
