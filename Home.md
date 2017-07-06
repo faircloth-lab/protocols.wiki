@@ -12,6 +12,10 @@
 
 # computational protocols
 
+## sequencing
+
+[[Fix Demultiplexing]]
+
 ## concatenated
 
 ## coalescent
