@@ -24,7 +24,7 @@ I've broken this document into component parts, because sometimes you might want
 
 3. Once your BioSamples are processed, you should receive a tab delimited file with accession numbers for each of your samples.  Before you start the next steps, make sure you have installed the [Aspera connect plugin](http://downloads.asperasoft.com/connect2/).  This plugin will allow you to use the browser to select raw read files from your computer to upload.
 
-4. Log in to the [NCBI submissions portal](https://submit.ncbi.nlm.nih.gov/), and click on the BioProject link:
+4. Log in to the [NCBI submissions portal](https://submit.ncbi.nlm.nih.gov/), and click on the SRA link:
 
     [[https://github.com/faircloth-lab/home/blob/master/images/ncbi-sra.png|alt=ncbi-sra]]
 
