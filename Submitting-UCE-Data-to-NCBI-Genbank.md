@@ -1,4 +1,4 @@
-`````
+```
 Title:       Submitting UCE Data to NCBI Genbank     
 Project:     faircloth-lab documentation project  
 Author:      Carl Oliveros, Brant Faircloth  
@@ -95,7 +95,6 @@ These are the steps to follow to submit data from enriched UCE contigs (and othe
     these types of loci (associated with ultra-conserved elements) accepting
     sequences < 200 bp was allowed.
     ```
-
 
     If you have more than 19 files, it appears you need to upload these in batches.  Once submitted, GenBank staff will provide your accession numbers and/or to feedback on your submission.
 
