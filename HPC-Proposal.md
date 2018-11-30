@@ -76,7 +76,7 @@ MD McGee, BC Faircloth, SR Borstein, J Zheng, CD Hulsey, PC Wainwright, ME Alfar
 # Grants awarded and/or pending
 
 ```
-DEB-1655624. Collaborative Research: All Birds: A Time-scaled Avian Tree From Integrated Phylogenomic and Fossil Data.
+NSF DEB-1655624. Awarded. Collaborative Research: All Birds: A Time-scaled Avian Tree From Integrated Phylogenomic and Fossil Data. LSU OSP Proposal #44798 - 1
 
-LSU OSP Proposal #44798 - 1
+NSF IOS-1754417. Awarded. Collaborative Research: Enhancers and the con- vergent evolution of limb reduction in squamates. LSU OSP Proposal #46220 - 1
 ```
