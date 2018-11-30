@@ -50,11 +50,9 @@ CH Oliveros, DJ Field, DT Ksepka, FK Barker, A Aleixo, MJ Andersen, P Alström,
 Published/Accepted
 ------------------
 
-F Alda, V Tagliacollo, M Bernt, B Waltz, W Ludt, BC Faircloth, ME Alfaro, J Albert, P Chakrabarty. In press. Resolving deep nodes in an ancient radiation of neotropical fishes in the presence of conflict-
-ing signals from incomplete lineage sorting. Systematic Biology.
+F Alda, V Tagliacollo, M Bernt, B Waltz, W Ludt, BC Faircloth, ME Alfaro, J Albert, P Chakrabarty. In press. Resolving deep nodes in an ancient radiation of neotropical fishes in the presence of conflicting signals from incomplete lineage sorting. Systematic Biology.
 
-MW Henson, VC Lanclos, BC Faircloth, JC Thrash. Cultivation and genomics of the first freshwater SAR11 (LD12) isolate. ISME Journal 12:1846–1860. pmid: 29599519
-doi: 10.1038/s41396-018-0092-2.
+MW Henson, VC Lanclos, BC Faircloth, JC Thrash. Cultivation and genomics of the first freshwater SAR11 (LD12) isolate. ISME Journal 12:1846–1860. pmid: 29599519 doi: 10.1038/s41396-018-0092-2.
 
 JA Esselstyn, CH Oliveros, MT Swanson, BC Faircloth (2017). Investigating difficult nodes in the placental mammal tree with expanded taxon sampling and thousands of ultraconserved elements. Genome Biol Evol 9:2308–2321. doi: 10.1093/gbe/evx168
 
