@@ -39,20 +39,26 @@ BEAST: https://doi.org/10.1093/molbev/mss075
 # Publications
 
 ```
-In prep
--------
+In review
+---------
 
-JA Esselstyn, CH Oliveros, MT Swanson, BC Faircloth. In prep. Interrogating difficult nodes in the placental mammal tree with thousands of loci and expanded taxon sampling.
+BC Faircloth, F Alda, K Hoekzma, MD Burns, C Oliveira, JS Albert, BF Melo, LE Ochoa, FF Roxo, P Chakrabarty, BL Sidlauskas, ME Alfaro. A target enrichment bait set for study- ing relationships among ostariophysan fishes. Methods in Ecology and Evolution. bioRxiv: 10.1101/432583.
 
-
-In revision
------------
-
-ME Alfaro, BC Faircloth, RC Harrington, L Sorenson, M Friedman, CE Thacker, and TJ Near. Explosive diversification of marine fishes at the Cretaceous-Paleogene boundary. Nature Ecol Evol.
+CH Oliveros, DJ Field, DT Ksepka, FK Barker, A Aleixo, MJ Andersen, P Alström, BW Benz, EL Braun, MJ Braun, GA Bravo, RT Brumfield, RT Chesser, S Claramunt, J Cracraft, AM Cuervo, EP Derryberry, TC Glenn, MG Harvey, PA Hosner, L Joseph, R Kimball, AL Mack, CM Miskelly, AT Peterson, MB Robbins, FH Sheldon, LF Silveira, BT Smith, ND White, RG Moyle, BC Faircloth. Earth history and the passerine superradiation. Proceedings of the National Academy of Sciences U S A.
 
 
 Published/Accepted
 ------------------
+
+F Alda, V Tagliacollo, M Bernt, B Waltz, W Ludt, BC Faircloth, ME Alfaro, J Albert, P Chakrabarty. In press. Resolving deep nodes in an ancient radiation of neotropical fishes in the presence of conflict-
+ing signals from incomplete lineage sorting. Systematic Biology.
+
+MW Henson, VC Lanclos, BC Faircloth, JC Thrash. Cultivation and genomics of the first freshwater SAR11 (LD12) isolate. ISME Journal 12:1846–1860. pmid: 29599519
+doi: 10.1038/s41396-018-0092-2.
+
+JA Esselstyn, CH Oliveros, MT Swanson, BC Faircloth (2017). Investigating difficult nodes in the placental mammal tree with expanded taxon sampling and thousands of ultraconserved elements. Genome Biol Evol 9:2308–2321. doi: 10.1093/gbe/evx168
+
+ME Alfaro, BC Faircloth, RC Harrington, L Sorenson, M Friedman, CE Thacker, and TJ Near (2018). Explosive diversification of marine fishes at the Cretaceous-Paleogene boundary.. Nature Ecol Evol. doi: 10.1038/s41559-018-0494-6
 
 BC Faircloth. Identifying conserved genomic elements and designing universal probe sets to enrich them. Methods Ecol Evol. doi: 10.1111/2041-210X.12754.
 
